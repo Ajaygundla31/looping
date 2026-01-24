@@ -9,7 +9,7 @@ resource "azurerm_virtual_network" "example-1" {
   address_space       = ["10.0.0.0/22"]
   location            = azurerm_resource_group.Rgs.location
 }
-resource "azurerm_subnet" "Snet1" {
+resource "azurerm_subnet" "snet1" {
   name = "Snet-1"
   virtual_network_name = azurerm_virtual_network.example-1.name
   address_prefixes = ["10.0.0.0/24"]
